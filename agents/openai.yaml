@@ -1,0 +1,4 @@
+interface:
+  display_name: "XXD Panel 396"
+  short_description: "彩笔手账：把照片里的主体画成留白充足、带手写随记的稚拙彩笔插画"
+  default_prompt: "Use $xxd-panel-396 to turn my photo into Crayon Keepsake artwork."

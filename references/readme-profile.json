@@ -1,0 +1,114 @@
+{
+  "skill_description": "XXD Panel 396｜Crayon Keepsake: keeps the photograph in the upper half and turns its subject and familiar objects into a naive frontal crayon drawing below, with wobbly lines, scribbled hatching, mostly unfilled forms, dabbed blush, and a few bright flat fills. A pale pink warm-white ground, high-key pastels, warm neighbouring hues and one cool accent frame a low, centred arrangement of enlarged focal objects and repeated little symbols, with a broad empty space above and small staggered handwritten notes at the sides naming things or actions in the photo. Outputs PNG top-bottom comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-396 or asks for a childlike crayon journal drawing, pastel doodles or handwritten keepsake poster from a photo.",
+  "short_description": "彩笔手账：把照片里的主体画成留白充足、带手写随记的稚拙彩笔插画",
+  "zh-CN": {
+    "name": "彩笔手账",
+    "tagline": "上半保留照片，下半把主体画成稚拙的彩笔手账插画。",
+    "look": "上半是原照片，下半换成淡粉暖白底上的儿童彩笔涂鸦。照片里的主体和典型物件被概括成正面形象，一件物件放大作焦点，场景变成重复的小符号；线条颤动，局部乱线排涂，主体多留白，只在焦点和符号上用高纯平涂与腮红点染。整体是高调粉彩，暖色邻近色统一，点一抹清冷色；主体居中、重心偏低，两侧散落几句阶梯断行的彩色手写字，写具体物件或动作，大片天头留白。",
+    "traits": [
+      "稚拙颤动线条",
+      "淡粉暖白底色",
+      "主体留白与彩笔排涂",
+      "低位居中构图",
+      "彩色手写随记"
+    ],
+    "good": [
+      "主体清楚的单人或单只动物照片，如一个人、一只猫",
+      "形状鲜明的日常物件，如花瓶、咖啡杯",
+      "能概括成小符号的自然场景，如花田、海边"
+    ],
+    "poor": [
+      "主体很多、难以归纳成正面形象的拥挤合照",
+      "依赖细节完整呈现的复杂机械或密集室内场景",
+      "希望画面没有手写字、留白或粉彩色彩的需求"
+    ]
+  },
+  "en": {
+    "name": "Crayon Keepsake",
+    "tagline": "Keeps the photo above and redraws its subject as a childlike crayon journal below.",
+    "look": "The upper half remains a photograph; below, the scene becomes a child's crayon doodle on pale pinkish warm white. Its subject and familiar objects become a frontal, naive figure, with one object enlarged as a focal point and bits of the setting repeated as small symbols. Wobbly outlines, scribbled hatching, mostly unfilled forms, bright local fills and dabbed blush keep the drawing airy. High-key pastels combine warm neighbouring hues with one cool accent; the subject sits low and centred, handwritten notes step down at its sides, and a wide space above stays empty.",
+    "traits": [
+      "Wobbly crayon lines",
+      "Pale pink warm-white ground",
+      "Mostly unfilled forms",
+      "Low centred arrangement",
+      "Staggered handwritten notes"
+    ],
+    "good": [
+      "A clear person or animal, such as one person or a cat",
+      "Distinct everyday objects, such as a vase or coffee cup",
+      "Simple outdoor scenes that can become small symbols, such as flowers or a beach"
+    ],
+    "poor": [
+      "Crowded group photos with no clear main subject",
+      "Complex machinery or dense interiors that depend on fine detail",
+      "Requests for no handwriting, no open space or no pastel colour"
+    ]
+  },
+  "ja": {
+    "name": "クレヨン日記",
+    "tagline": "上には写真を残し、下には主役を幼いクレヨン日記の絵として描きます。",
+    "look": "上半分には元の写真が残り、下半分は淡いピンクがかった温白色の地に、子どものクレヨン画が広がります。写真の主役や見慣れた小物を正面向きの素朴な姿にまとめ、一つの物を大きな焦点にし、場面の要素を小さな記号として繰り返します。線は揺れ、塗りは走り書きのようで、形の多くは塗り残し、焦点や記号だけに鮮やかな色と頬紅の点が入ります。明るいパステルを暖色の近い色でまとめ、冷たい色を一色添えます。主役は低い位置の中央に置き、両側には具体的な物や動作を記す色とりどりの手書き文字が段々に並び、上には広い余白が残ります。",
+    "traits": [
+      "揺れるクレヨン線",
+      "淡いピンクの温白色",
+      "塗り残しの多い形",
+      "低い中央配置",
+      "段々に並ぶ手書き文字"
+    ],
+    "good": [
+      "主役がはっきりした一人または一匹の写真：人、猫など",
+      "形の分かりやすい日用品：花瓶、コーヒーカップなど",
+      "小さな記号にまとめやすい自然の場面：花畑、海辺など"
+    ],
+    "poor": [
+      "主役を絞りにくい大人数の集合写真",
+      "細部の再現が必要な複雑な機械や物の多い室内",
+      "手書き文字や余白、パステル色を避けたい場合"
+    ]
+  },
+  "ko": {
+    "name": "크레용 일기",
+    "tagline": "위쪽에는 사진을 남기고 아래쪽에는 주제를 어린아이의 크레용 일기 그림으로 그립니다.",
+    "look": "위쪽 절반에는 원래 사진이 남고, 아래쪽은 연한 분홍빛이 도는 따뜻한 흰 바탕의 어린이 크레용 낙서로 바뀝니다. 사진의 주체와 익숙한 물건을 정면을 향한 서툰 그림으로 간추리고, 물건 하나를 크게 초점으로 삼으며 장면의 요소는 작은 기호로 반복합니다. 선은 흔들리고 칠은 어지러운 빗금처럼 보이며, 형태 대부분은 색을 비워 둔 채 초점과 기호에만 선명한 평면색과 볼의 붉은 점을 더합니다. 밝은 파스텔을 따뜻한 유사색으로 맞추고 차가운 색 하나를 곁들입니다. 주체는 아래쪽 중앙에 놓이고, 양옆에는 구체적인 사물이나 동작을 적은 여러 색의 손글씨가 계단처럼 배치되며 위에는 넓은 빈 공간이 남습니다.",
+    "traits": [
+      "흔들리는 크레용 선",
+      "연한 분홍빛 따뜻한 흰 바탕",
+      "색을 비워 둔 형태",
+      "낮은 중앙 배치",
+      "계단식 손글씨 메모"
+    ],
+    "good": [
+      "주체가 뚜렷한 한 사람이나 동물 사진: 사람 한 명, 고양이 한 마리",
+      "형태가 분명한 생활용품: 꽃병, 커피잔",
+      "작은 기호로 간추리기 쉬운 자연 장면: 꽃밭, 해변"
+    ],
+    "poor": [
+      "중심 주체를 가리기 어려운 단체 사진",
+      "세부 묘사가 중요한 복잡한 기계나 물건이 많은 실내",
+      "손글씨와 여백, 파스텔 색을 원하지 않는 경우"
+    ]
+  },
+  "ar": {
+    "name": "يوميات الشمع",
+    "tagline": "يُبقي الصورة في الأعلى ويرسم موضوعها في الأسفل كصفحة يوميات طفولية بأقلام الشمع.",
+    "look": "يبقى النصف العلوي صورة فوتوغرافية، ويتحول النصف السفلي إلى خربشات بأقلام الشمع على أرضية بيضاء دافئة تميل إلى الوردي الفاتح. يُختزل موضوع الصورة وأشياؤها المألوفة إلى هيئة أمامية طفولية، ويُكبّر غرض واحد ليكون محور الرسم، فيما تتكرر عناصر المشهد كرموز صغيرة. الخطوط مرتجفة والتظليل مخربش، وتظل معظم الأشكال بلا تعبئة؛ أما الألوان المسطحة الزاهية ولمسات الخدود فتظهر في المحور والرموز. تجمع الألوان الباستيلية الفاتحة درجات دافئة متجاورة مع لمسة باردة واحدة. يستقر الموضوع منخفضاً في الوسط، وتحيط به من الجانبين ملاحظات صغيرة بخط اليد وألوان متباينة عن أشياء أو أفعال محددة، مع مساحة واسعة خالية أعلاه.",
+    "traits": [
+      "خطوط شمعية مرتجفة",
+      "أرضية بيضاء دافئة وردية",
+      "أشكال غير مكتملة التلوين",
+      "تكوين منخفض في الوسط",
+      "ملاحظات متدرجة بخط اليد"
+    ],
+    "good": [
+      "صورة لشخص أو حيوان واحد واضح، مثل شخص أو قطة",
+      "أغراض يومية ذات شكل مميز، مثل مزهرية أو فنجان قهوة",
+      "مشاهد طبيعية بسيطة يمكن اختزالها إلى رموز، مثل حقل زهور أو شاطئ"
+    ],
+    "poor": [
+      "صور جماعية مزدحمة يصعب تحديد موضوعها",
+      "آلات معقدة أو غرف مزدحمة تعتمد على تفاصيل دقيقة",
+      "طلبات تخلو من الكتابة اليدوية أو المساحة البيضاء أو ألوان الباستيل"
+    ]
+  }
+}

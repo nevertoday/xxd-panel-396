@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 396｜Crayon Keepsake: keeps the photograph in the upper half and turns its subject and familiar objects into a naive frontal crayon drawing below, with wobbly lines, scribbled hatching, mostly unfilled forms, dabbed blush, and a few bright flat fills. A pale pink warm-white ground, high-key pastels, warm neighbouring hues and one cool accent frame a low, centred arrangement of enlarged focal objects and repeated little symbols, with a broad empty space above and small staggered handwritten notes at the sides naming things or actions in the photo. Outputs PNG top-bottom comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-396 or asks for a childlike crayon journal drawing, pastel doodles or handwritten keepsake poster from a photo.",
-  "short_description": "彩笔手账：把照片里的主体画成留白充足、带手写随记的稚拙彩笔插画",
+  "short_description": "淡粉腮红小画·乱线排涂·儿童贴纸书：把照片里的主体画成留白充足、带手写随记的稚拙彩笔插画",
   "zh-CN": {
-    "name": "彩笔手账",
+    "name": "淡粉腮红小画·乱线排涂·儿童贴纸书",
+    "old_name": "彩笔手账",
+    "open": "下半张头顶空出一大片，什么也不放。涂鸦全沉在底边，连花瓶和牛角包都长了腮红。",
+    "points": [
+      {
+        "title": "画成涂鸦还留着记号",
+        "text": "牛角包和红茶那张，白瓷杯内壁本来印着一朵小玫瑰。改成侧视并添了腮红笑脸，杯口内侧仍留着它。只要这处记号在，它就还是原来那只茶杯。",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "向天空借来一片海",
+        "text": "晚霞海滩那张，满海粉红是从天上借来的。原图湿滩发黑，天边挂着一道粉霞。成品拿这抹粉涂满了海和云。海滩不再沉闷，整块底边明快甜润。",
+        "sample": "sample-04.png"
+      }
+    ],
+    "trick": "画彩笔涂鸦，位置得定在底边。主体压中轴，贴着底边切出去，上面空白不加装饰。乱线和手写字本来细碎，聚在底边才热闹不乱。",
+    "trick_prompt": "淡粉暖白底彩笔涂鸦，主体压中轴、重心偏低、底边出血，天头不加装饰；稚拙颤线加乱线排涂，两侧手写小字。",
+    "when": "拍宠物、点心或者花草的日常照片：窗台上的猫、红茶杯和牛角包。",
     "tagline": "上半保留照片，下半把主体画成稚拙的彩笔手账插画。",
     "look": "上半是原照片，下半换成淡粉暖白底上的儿童彩笔涂鸦。照片里的主体和典型物件被概括成正面形象，一件物件放大作焦点，场景变成重复的小符号；线条颤动，局部乱线排涂，主体多留白，只在焦点和符号上用高纯平涂与腮红点染。整体是高调粉彩，暖色邻近色统一，点一抹清冷色；主体居中、重心偏低，两侧散落几句阶梯断行的彩色手写字，写具体物件或动作，大片天头留白。",
     "traits": [
